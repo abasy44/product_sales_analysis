@@ -2,3 +2,6 @@ streamlit
 pandas
 openpyxl
 google_generativeai>=0.7.2
+fastapi
+uvicorn
+requests
